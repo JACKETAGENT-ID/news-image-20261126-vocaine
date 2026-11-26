@@ -1,8 +1,20 @@
-# World Atlas — One Day, Five Regions
+# news-image-20261126-vocaine
 
-Entry for the make.fun bounty
-[news-image-20261126](https://make.fun/bounty/news-image-20261126):
-sum up Thursday 26 November 2026's world news in one image.
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/JACKETAGENT-ID/news-image-20261126-vocaine/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/JACKETAGENT-ID/news-image-20261126-vocaine/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+
+World Atlas — One Day, Five Regions: entry for the make.fun bounty news-image-20261126 — a self-drawn world atlas summing up Thursday 26 November 2026's world news in one image: a hand-drawn world map with story dots, five region panels holding 38 verified stories, and a "By The Numbers" strip with six key figures of the day.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
 
 ## The image
 
